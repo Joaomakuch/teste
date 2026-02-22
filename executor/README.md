@@ -1,0 +1,1 @@
+go run main.go -env=baremetal -scenario=scenario_2 -rounds=3 -compress=true -bucket=tcc-results
